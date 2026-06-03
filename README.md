@@ -1,5 +1,5 @@
 # Rethinking Prosperity
-
+**Forked from https://github.com/HaseebUllahButt/Rethinking-Prosperity** 
 A data visualization presentation exploring the relationship between economic growth and human wellbeing. Through interactive charts and visualizations, this project examines the hidden costs of consumerism: atomized families, mental health crises, demographic decline, and the erosion of wellbeing in even the wealthiest nations.
 
 ## About
